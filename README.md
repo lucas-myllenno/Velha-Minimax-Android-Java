@@ -1,16 +1,24 @@
-# Técnica do Minimax (App Android)
+# Jogo da Velha com Minimax
 
-* Um jogo da velha 3x3 que usa a técnica do Minimax para vencer o usuário. Desenvolvido como uma atividade da universidade
-(Ciência da Computação - UEPB) para a disciplina de Inteligência Artificial.
-* Versão Android 4.2.2
+Este projeto é um aplicativo Android de jogo da velha 3x3 em que o jogador enfrenta a CPU. A CPU utiliza a técnica de inteligência artificial **Minimax** para analisar as jogadas possíveis e escolher uma movimentação estratégica.
 
-# Importante
+O projeto foi construído em **Java** para uma **versão antiga do Android**. O código configura o SDK de compilação e destino com a API 17, compatível com Android 4.2 (Jelly Bean), e utiliza uma estrutura de projeto Android tradicional.
 
-* Neste aplicativo foi incluído a opção de passar a vez ao iniciar uma partida. 
-Quando o usuário decide por passar a vez, a maximização vira minimização e vice-versa,
-pois a árvore é gerada sempre levando o usuário como o jogador inicial.
+## O que é a técnica Minimax?
 
-# Imagens
+Minimax é um algoritmo de decisão usado em jogos de dois participantes, nos quais os jogadores se alternam e um busca vencer enquanto o outro tenta impedir essa vitória. Ele constrói uma árvore com os estados possíveis do jogo a partir da jogada atual.
+
+Em cada estado, o algoritmo atribui uma pontuação ao resultado: vitória da CPU, derrota da CPU ou empate. Nas jogadas da CPU, usa a estratégia de **maximização**, escolhendo o cenário com maior pontuação; nas jogadas do adversário, considera a melhor resposta possível para o adversário por meio da **minimização**. Dessa forma, o aplicativo simula os próximos movimentos e escolhe a jogada que oferece o melhor resultado, mesmo considerando as melhores respostas do usuário.
+
+No jogo da velha, o Minimax pode explorar todas as partidas possíveis. Como existem apenas nove posições, a CPU consegue encontrar uma jogada que garante empate ou vitória, caso o usuário permita.
+
+## Opção de passar a vez
+
+O aplicativo permite passar a vez ao iniciar uma partida. Quando o usuário escolhe essa opção, a CPU faz o primeiro movimento.
+
+Nesse caso, os papéis da árvore de possibilidades são invertidos: a maximização passa a representar o jogador da CPU e a minimização representa o usuário. Por isso, a geração da árvore considera o jogador que começa a partida.
+
+## Imagens
 
 > Tela inicial:
 
